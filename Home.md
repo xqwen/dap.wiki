@@ -9,8 +9,8 @@
 
 * [2. Case Studies](#2-case-studies)
   * [2.1 Enrichment Analysis](#21-enrichment-analysis)
-    * [Enrichment Analysis for cis-eQTL](#enrichment-analysis-in-cis-eqtl-mapping)
-    * [Enrichment Analysis for GWAS](#enrichment-analysis-in-gwas)
+    * [2.1.1 Enrichment Analysis for cis-eQTL](#211-enrichment-analysis-in-cis-eqtl-mapping)
+    * [2.1.2 Enrichment Analysis for GWAS](#212-enrichment-analysis-in-gwas)
   * [2.2 QTL Discovery](#22-qtl-discovery)
 
   * [2.3 Multi-SNP Fine-mapping](#23-multi-snp-fine-mapping)
