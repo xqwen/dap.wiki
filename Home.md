@@ -1,4 +1,4 @@
-# Tutorial for Integrative Genetic Association Analysis using TORUS and DAP
+#Integrative Genetic Association Analysis using TORUS and DAP: A Tutorial
 
 
 * [1. Overview](#overview-of-integrative-genetic-association-analysis)
