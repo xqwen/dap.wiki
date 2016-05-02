@@ -1,6 +1,4 @@
-Welcome to the dap wiki!
-
-# Tutorial for Integrative Genetic Association Analysis
+# Tutorial for Integrative Genetic Association Analysis using TORUS and DAP
 
 
 * [Overview](#overview-of-integrative-genetic-association-analysis)
