@@ -69,15 +69,15 @@ In our demonstration, we use two types of input format to run the enrichment ana
 
 #### [2.1.2 Enrichment Analysis in GWAS](https://github.com/xqwen/dap/wiki/Case-study:-enrichment-analysis-in-GWAS) 
 
-In this example, we demonstrate the enrichment analysis in GWAS of a complex trait (HDL) using the genomic annotations used in [Gusev et al, 2014](http://www.cell.com/ajhg/abstract/S0002-9297(14)00426-1) (downloaded from [here](https://data.broadinstitute.org/alkesgroup/ANNOTATIONS/)). In this analysis, we use the summary-level single SNP association testing z-scores originally used by [Pickrell, 2014](http://www.cell.com/ajhg/abstract/S0002-9297(14)00263-8). Follow the [link](enrichment/gwas/) for details.
+In this example, we demonstrate the enrichment analysis in GWAS of a complex trait (HDL) using the genomic annotations used in [Gusev et al, 2014](http://www.cell.com/ajhg/abstract/S0002-9297(14)00426-1) (downloaded from [here](https://data.broadinstitute.org/alkesgroup/ANNOTATIONS/)). In this analysis, we use the summary-level single SNP association testing z-scores originally used by [Pickrell, 2014](http://www.cell.com/ajhg/abstract/S0002-9297(14)00263-8). Follow the [link](https://github.com/xqwen/dap/wiki/Case-study:-enrichment-analysis-in-GWAS) for details.
 
 ### [2.2 QTL Discovery](https://github.com/xqwen/dap/wiki/Case-study:-QTL-discovery) 
 
 QTL discovery aims to perform multiple hypothesis testing and identify genomic loci that harbor causal variants. In cis-eQTL mapping, QTL discovery is often referred to as eGene discovery. 
-The analysis is done by the executable ```torus```, and the details can be found [here](https://github.com/xqwen/dap/tree/master/tutorial/QTL_discovery).
+The analysis is done by the executable ```torus```, and the details can be found [here](https://github.com/xqwen/dap/wiki/Case-study:-QTL-discovery).
 
 ### [2.3 Multi-SNP Fine-mapping](https://github.com/xqwen/dap/wiki/Case-study:-multi-SNP-fine-mapping)
 
-in this section of the tutorial, we provide detailed instructions for multi-SNP fine-mapping analysis using DAP. Some useful utility scripts to aid interpreting fine-mapping results are also introduced [here](multi-SNP_fine-mapping/).
+in this section of the tutorial, we provide detailed instructions for multi-SNP fine-mapping analysis using DAP. Some useful utility scripts to aid interpreting fine-mapping results are also introduced [here](https://github.com/xqwen/dap/wiki/Case-study:-multi-SNP-fine-mapping).
 
    
