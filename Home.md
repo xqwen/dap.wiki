@@ -7,13 +7,13 @@
   * [1.3 Supported Data Structure](#13-supported-data-structure)
   * [1.4 Summary Statistics vs. Individual-Level Data](#14-summary-statistics-vs-individual-level-data)
 
-* [2. Case Studies](#case-studies)
-  * [2.1 Enrichment Analysis](#enrichment-analysis)
+* [2. Case Studies](#2-case-studies)
+  * [2.1 Enrichment Analysis](#21-enrichment-analysis)
     * [Enrichment Analysis for cis-eQTL](#enrichment-analysis-in-cis-eqtl-mapping)
     * [Enrichment Analysis for GWAS](#enrichment-analysis-in-gwas)
-  * [2.2 QTL Discovery](#qtl-discovery)
+  * [2.2 QTL Discovery](#22-qtl-discovery)
 
-  * [2.3 Multi-SNP Fine-mapping](#multi-snp-fine-mapping)
+  * [2.3 Multi-SNP Fine-mapping](#23-multi-snp-fine-mapping)
 
 
 ## 1. Overview of Integrative Genetic Association Analysis
