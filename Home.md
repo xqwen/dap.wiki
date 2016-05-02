@@ -1,11 +1,11 @@
 #Integrative Genetic Association Analysis using TORUS and DAP: A Tutorial
 
 
-* [1. Overview](#overview-of-integrative-genetic-association-analysis)
-  * [Types of Applications](#types-of-applications)
-  * [Defining Genomic Loci](#defining-genomic-loci)
-  * [Supported Data Structure](#supported-data-structure)
-  * [Summary Statistics vs. Individual-Level Data](#summary-statistics-vs-individual-level-data)
+* [1. Overview](#1-overview-of-integrative-genetic-association-analysis)
+  * [1.1 Types of Applications](#11-types-of-applications)
+  * [1.2 Defining Genomic Loci](#12-defining-genomic-loci)
+  * [1.3 Supported Data Structure](#13-supported-data-structure)
+  * [1.4 Summary Statistics vs. Individual-Level Data](#14-summary-statistics-vs-individual-level-data)
 
 * [2. Case Studies](#case-studies)
   * [2.1 Enrichment Analysis](#enrichment-analysis)
