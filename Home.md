@@ -1,4 +1,4 @@
-#Integrative Genetic Association Analysis using TORUS and DAP: A Tutorial
+# Integrative Genetic Association Analysis using TORUS and DAP: A Tutorial
 
 
 * [1. Overview](#1-overview-of-integrative-genetic-association-analysis)
@@ -39,8 +39,11 @@ In molecular QTL mapping, the candidate (cis) locus for each molecular phenotype
  
 
 ### 1.3 Supported Data Structure
+Version 2 of the DAP implementation is only optimized for single stduy setting. 
+The previous version supports genetic association data collected in a single study or in a meta-analytic setting. We are actively working on extending the software to support applications like multi-tissue eQTL mapping as described in [Flutre et al, 2013](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003486). 
+We will gradually integrate the features for multiple data structures back into version 2. 
+This tutorial only covers the case of single association studies.
 
-We currently support genetic association data collected in a single study or in a meta-analytic setting. We are actively working on extending the software to support applications like multi-tissue eQTL mapping as described in [Flutre et al, 2013](http://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1003486). 
 
 
 ### 1.4 Summary Statistics vs. Individual-Level Data
